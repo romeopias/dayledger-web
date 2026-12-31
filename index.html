@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123f34">
+  <meta name="description" content="A personal practice, task and finance workspace.">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <title>DayLedger · Practice workspace</title>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><img src="./icon.svg" alt=""><div><strong>DayLedger</strong><small data-i18n="Practice workspace">Practice workspace</small></div></div>
+      <div class="nav-heading" data-i18n="WORKSPACE">WORKSPACE</div>
+      <nav id="navigation" aria-label="Main navigation"></nav>
+      <div class="sidebar-note"><span class="status-dot"></span> <span data-i18n="Local workspace">Local workspace</span><small data-i18n="Data stays in this browser">Data stays in this browser</small></div>
+    </aside>
+    <main>
+      <header class="topbar"><div><span class="eyebrow" data-i18n="DAYLEDGER WORKSPACE">DAYLEDGER WORKSPACE</span><div id="today" class="top-date"></div></div><div class="top-actions"><label class="language-control"><span data-i18n="Language">Language</span><select id="language-select" aria-label="Language"><option value="en">English</option><option value="bn">বাংলা</option></select></label><button class="button secondary" id="quick-add">＋ New entry</button></div></header>
+      <div id="view" class="view"></div>
+    </main>
+  </div>
+  <dialog id="editor"><form id="edit-form"><div class="dialog-head"><div><span class="eyebrow">DAYLEDGER</span><h2 id="dialog-title"></h2></div><button type="button" class="icon-button" id="close-dialog" aria-label="Close">×</button></div><div id="fields"></div><div id="dialog-error" role="alert"></div><div class="dialog-actions"><button type="button" class="button danger" id="delete-item" data-i18n="Delete">Delete</button><span class="spacer"></span><button type="button" class="button secondary" id="cancel-dialog" data-i18n="Cancel">Cancel</button><button class="button primary" type="submit" data-i18n="Save">Save</button></div></form></dialog>
+  <input type="file" id="import-file" accept=".json,application/json" hidden>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <section id="print-report" aria-hidden="true"></section>
+  <script src="./i18n.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
