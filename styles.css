@@ -28,6 +28,11 @@ main{min-width:0}
 .topbar{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px clamp(20px,4vw,60px);border-bottom:1px solid var(--line);background:#fafaf6}
 .eyebrow{color:var(--green)}
 .top-date{font-size:14px;color:var(--muted);margin-top:4px}
+.app-download{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:22px clamp(20px,4vw,60px) 0;padding:13px 16px;background:var(--paper);border:1px solid var(--line);border-radius:15px}
+.app-download strong,.app-download small{display:block}
+.app-download small{color:var(--muted);font-size:12px;margin-top:3px}
+.app-download a{text-decoration:none;flex:none}
+a:focus-visible{outline:3px solid #72a68b;outline-offset:2px}
 .view{padding:29px clamp(20px,4vw,60px) 55px;max-width:1500px;margin:auto}
 h1,h2,h3,p{margin:0}
 h1{font-size:clamp(27px,3.2vw,40px);letter-spacing:-.045em;line-height:1.12}
@@ -120,3 +125,4 @@ dialog::backdrop{background:#142a245e}
 @media(max-width:720px){.app{display:block;padding-bottom:70px}.sidebar{position:fixed;z-index:3;top:auto;bottom:0;height:auto;width:100%;padding:5px 4px;background:var(--deep)}.brand,.nav-heading,.sidebar-note{display:none}nav{grid-template-columns:repeat(5,minmax(0,1fr));gap:0}nav button{flex-direction:column;gap:3px;padding:7px 2px;font-size:10px;border-radius:9px}nav button.active{box-shadow:none}.topbar{min-height:67px;padding:10px 16px}.view{padding:22px 16px 30px}.hero{padding:20px}.settings-grid{grid-template-columns:1fr}.page-head{flex-wrap:wrap}.bar-row{grid-template-columns:85px minmax(0,1fr) auto}.form-grid{grid-template-columns:1fr}}
 @media print{body{background:white;color:#111}.app,dialog,#toast,#import-file{display:none!important}#print-report{display:block!important;font:11pt/1.4 system-ui,sans-serif}#print-report h1{font-size:22pt}#print-report h2{font-size:15pt;margin:14pt 0 5pt}#print-report table{font-size:9pt}#print-report th,#print-report td{padding:5pt;border-bottom:1px solid #bbb}#print-report tr{break-inside:avoid}#print-report .card{box-shadow:none;border:1px solid #bbb} @page{margin:16mm}}
 @media(max-width:720px){.top-actions{gap:6px}.language-control span,#quick-add{display:none}.topbar{gap:8px}.top-date{font-size:12px}}
+@media(max-width:720px){.app-download{margin:14px 16px 0;padding:11px 12px}.app-download .button{padding:10px 12px}}
